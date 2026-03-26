@@ -1,0 +1,64 @@
+╭────────────────────────────── 🤖 Agent Started ──────────────────────────────╮
+│                                                                              │
+│  Agent: Market Researcher                                                    │
+│                                                                              │
+│  Task: Research current market conditions for the given topic: `A tech       │
+│  company preparing for a 2026 IPO`. Return exactly 5 key market trends.      │
+│  Each trend must include a brief explanation (what is happening) and why it  │
+│  matters for IPO markets.                                                    │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+ERROR:root:Failed to connect to OpenAI API: Connection error.
+ERROR:root:OpenAI API call failed: Failed to connect to OpenAI API: Connection error.
+[CrewAIEventsBus] Warning: Event pairing mismatch. 'llm_call_failed' closed 
+'agent_execution_started' (expected 'llm_call_started')
+[91mAn unknown error occurred. Please check the details below.[0m
+[91mError details: Failed to connect to OpenAI API: Connection error.[0m
+[91mAn unknown error occurred. Please check the details below.[0m
+[91mError details: Failed to connect to OpenAI API: Connection error.[0m
+╭────────────────────────────── 🤖 Agent Started ──────────────────────────────╮
+│                                                                              │
+│  Agent: Market Researcher                                                    │
+│                                                                              │
+│  Task: Research current market conditions for the given topic: `A tech       │
+│  company preparing for a 2026 IPO`. Return exactly 5 key market trends.      │
+│  Each trend must include a brief explanation (what is happening) and why it  │
+│  matters for IPO markets.                                                    │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+ERROR:root:Failed to connect to OpenAI API: Connection error.
+ERROR:root:OpenAI API call failed: Failed to connect to OpenAI API: Connection error.
+[CrewAIEventsBus] Warning: Event pairing mismatch. 'llm_call_failed' closed 
+'agent_execution_started' (expected 'llm_call_started')
+[91mAn unknown error occurred. Please check the details below.[0m
+[91mError details: Failed to connect to OpenAI API: Connection error.[0m
+[91mAn unknown error occurred. Please check the details below.[0m
+[91mError details: Failed to connect to OpenAI API: Connection error.[0m
+╭────────────────────────────── 🤖 Agent Started ──────────────────────────────╮
+│                                                                              │
+│  Agent: Market Researcher                                                    │
+│                                                                              │
+│  Task: Research current market conditions for the given topic: `A tech       │
+│  company preparing for a 2026 IPO`. Return exactly 5 key market trends.      │
+│  Each trend must include a brief explanation (what is happening) and why it  │
+│  matters for IPO markets.                                                    │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+ERROR:root:Failed to connect to OpenAI API: Connection error.
+ERROR:root:OpenAI API call failed: Failed to connect to OpenAI API: Connection error.
+[CrewAIEventsBus] Warning: Event pairing mismatch. 'llm_call_failed' closed 
+'agent_execution_started' (expected 'llm_call_started')
+[91mAn unknown error occurred. Please check the details below.[0m
+[91mError details: Failed to connect to OpenAI API: Connection error.[0m
+[91mAn unknown error occurred. Please check the details below.[0m
+[91mError details: Failed to connect to OpenAI API: Connection error.[0m
+[CrewAIEventsBus] Warning: Event pairing mismatch. 'agent_execution_error' 
+closed 'task_started' (expected 'agent_execution_started')
+[CrewAIEventsBus] Warning: Event pairing mismatch. 'task_failed' closed 
+'crew_kickoff_started' (expected 'task_started')
+[CrewAIEventsBus] Warning: Ending event 'crew_kickoff_failed' emitted with empty
+scope stack. Missing starting event?
+Kickoff failed: ConnectionError: Failed to connect to OpenAI API: Connection error.
